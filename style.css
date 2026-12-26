@@ -168,3 +168,12 @@ footer a:hover{color:var(--ink)}
 .zoom-prev{left:20px;top:50%;transform:translateY(-50%)}
 .zoom-next{right:20px;top:50%;transform:translateY(-50%)}
 @media (max-width:700px){.zoom-prev,.zoom-next{top:auto;bottom:20px;transform:none}}
+
+/* animated hands and recordings */
+.views.hands img{aspect-ratio:4/5}
+#hands h2{text-wrap:balance}
+.listen{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center;margin-top:56px;padding:36px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(180deg,#14203a,var(--panel) 60%)}
+.listen h3{font-size:28px}
+.listen p{margin-top:12px;color:var(--muted)}
+.listen svg{width:100%;height:auto;display:block}
+@media (max-width:900px){.listen{grid-template-columns:1fr;padding:24px;gap:24px}.views.hands{grid-template-columns:repeat(3,78%);overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 0 8px}.views.hands figure{scroll-snap-align:start}}
